@@ -8,7 +8,7 @@
     --text-subdued: #a7a7a7;
     --essential-base: #ffffff;
     --essential-subdued: #727272;
-    --essential-bright: #1DB954; /* Keeping the neon green accent */
+    --essential-bright: #1DB954; 
     --hover-effect: rgba(255, 255, 255, 0.1);
 }
 
@@ -41,7 +41,7 @@ body {
 ::-webkit-scrollbar-thumb {
     background: rgba(255, 255, 255, 0.3);
     border-radius: 6px;
-    border: 3px solid var(--bg-highlight); /* Match main background to look floating */
+    border: 3px solid var(--bg-highlight); 
 }
 ::-webkit-scrollbar-thumb:hover { background: rgba(255, 255, 255, 0.5); }
 
@@ -138,7 +138,6 @@ button:active { transform: scale(0.95); }
     flex-grow: 1;
     position: relative;
 }
-/* A background pseudo-element to create the gradient transition at top */
 .content-scroll::before {
     content: '';
     position: absolute;
