@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DECIBEL - Web Player</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <nav class="sidebar">
+            <div class="brand">
+                <img src="assets/logo.svg" alt="Decibel Logo" class="logo">
+                <span class="brand-name">DECIBEL</span>
+            </div>
+            
+            <ul class="nav-links">
+                <li class="active"><span class="icon">🏠</span> Home</li>
+                <li><span class="icon">🔍</span> Search</li>
+                <li><span class="icon">📚</span> Your Library</li>
+            </ul>
+
+            <div class="playlists">
+                <div class="playlist-header">
+                    <span>PLAYLISTS</span>
+                    <button class="add-btn">+</button>
+                </div>
+                <ul class="playlist-list">
+                    <li>Starboy - The Weeknd</li>
+                    <li>Midnights - Taylor Swift</li>
+                    <li>Divide - Ed Sheeran</li>
+                    <li>ASTROWORLD - Travis Scott</li>
+                    <li>Future Nostalgia - Dua Lipa</li>
+                </ul>
+            </div>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="main-view">
+            <header class="topbar">
+                <div class="nav-arrows">
+                    <button class="arrow-btn" disabled>&lt;</button>
+                    <button class="arrow-btn" disabled>&gt;</button>
+                </div>
+                <div class="user-profile">
+                    <div class="avatar">U</div>
+                    <span>User</span>
+                </div>
+            </header>
+
+            <div class="content-scroll">
+                <section class="greeting-section">
+                    <h1 id="greeting">Good Evening</h1>
+                    <div class="quick-picks-grid">
+                        <div class="quick-pick-card">
+                            <div class="card-img liked-img">BL</div>
+                            <span>Blinding Lights</span>
+                            <button class="play-btn" data-audio="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/17/b4/8f/17b48f9a-0b93-6bb8-fe1d-3a16623c2cfb/mzaf_9560252727299052414.plus.aac.p.m4a" data-title="Blinding Lights" data-artist="The Weeknd">▶</button>
+                        </div>
+                        <div class="quick-pick-card">
+                            <div class="card-img mix-img">SY</div>
+                            <span>Shape of You</span>
+                            <button class="play-btn" data-audio="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/44/c7/4f/44c74f0d-72dc-6143-d4d0-ba14d661ca0d/mzaf_9566898362556366703.plus.aac.p.m4a" data-title="Shape of You" data-artist="Ed Sheeran">▶</button>
+                        </div>
+                        <div class="quick-pick-card">
+                            <div class="card-img mix-img">LV</div>
+                            <span>Levitating</span>
+                            <button class="play-btn" data-audio="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/59/dc/4d/59dc4dda-93ff-8f1c-c536-f005f6ea6af5/mzaf_3066686759813252385.plus.aac.p.m4a" data-title="Levitating" data-artist="Dua Lipa">▶</button>
+                        </div>
+                        <div class="quick-pick-card">
+                            <div class="card-img mix-img">AW</div>
+                            <span>As It Was</span>
+                            <button class="play-btn" data-audio="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/67/10/16/67101606-3869-ca44-6c03-e13d6322cb51/mzaf_1135399237022217274.plus.aac.p.m4a" data-title="As It Was" data-artist="Harry Styles">▶</button>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="shelf-section">
+                    <div class="shelf-header">
+                        <h2>Made For You</h2>
+                        <span class="see-all">Show all</span>
+                    </div>
+                    <div class="shelf-grid">
+                        <div class="shelf-card">
+                            <div class="card-image-wrapper">
+                                <div class="card-img-placeholder mix-1">TH</div>
+                                <button class="play-btn-large" data-audio="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/da/7d/f1/da7df14b-8ee6-5020-d850-ccc0381eb141/mzaf_5511967710095380808.plus.aac.p.m4a" data-title="God's Plan" data-artist="Drake">▶</button>
+                            </div>
+                            <h3>Top Hits</h3>
+                            <p>Drake, The Weeknd, Ariana G...</p>
+                        </div>
+                        <div class="shelf-card">
+                            <div class="card-image-wrapper">
+                                <div class="card-img-placeholder mix-2">RC</div>
+                                <button class="play-btn-large" data-audio="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8f/11/52/8f1152a9-fd5f-0021-f546-b97579c22ec3/mzaf_3962258993076347789.plus.aac.p.m4a" data-title="Bohemian Rhapsody" data-artist="Queen">▶</button>
+                            </div>
+                            <h3>Rock Classics</h3>
+                            <p>Queen, AC/DC, Nirvana...</p>
+                        </div>
+                        <div class="shelf-card">
+                            <div class="card-image-wrapper">
+                                <div class="card-img-placeholder mix-3">PM</div>
+                                <button class="play-btn-large" data-audio="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1d/56/2a/1d562a07-dc5f-a9c0-1f36-2051a8c14eb7/mzaf_7214829135431340590.plus.aac.p.m4a" data-title="Anti-Hero" data-artist="Taylor Swift">▶</button>
+                            </div>
+                            <h3>Pop Mix</h3>
+                            <p>Harry Styles, Taylor Swift, Billie...</p>
+                        </div>
+                        <div class="shelf-card">
+                            <div class="card-image-wrapper">
+                                <div class="card-img-placeholder mix-4">HW</div>
+                                <button class="play-btn-large" data-audio="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/62/0a/a5/620aa56f-189e-708a-80f0-cebdada3872e/mzaf_7131619873177773332.plus.aac.p.m4a" data-title="Lose Yourself" data-artist="Eminem">▶</button>
+                            </div>
+                            <h3>Hip Hop Workout</h3>
+                            <p>Eminem, Kanye West, Kendrick...</p>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
+
+        <!-- Now Playing Bar -->
+        <footer class="now-playing-bar">
+            <div class="track-info">
+                <div class="track-art">Art</div>
+                <div class="track-details">
+                    <span class="track-name">Sample Track</span>
+                    <span class="track-artist">Sample Artist</span>
+                </div>
+                <button class="like-btn">♡</button>
+            </div>
+
+            <div class="player-controls">
+                <div class="control-buttons">
+                    <button class="control-icon">🔀</button>
+                    <button class="control-icon">⏮</button>
+                    <button class="control-icon play-pause-btn" id="main-play-btn">▶</button>
+                    <button class="control-icon">⏭</button>
+                    <button class="control-icon">🔁</button>
+                </div>
+                <div class="playback-timeline">
+                    <span class="time-current">0:00</span>
+                    <div class="progress-bar-bg">
+                        <div class="progress-bar-fill" id="playback-progress"></div>
+                        <div class="progress-bar-handle"></div>
+                    </div>
+                    <span class="time-total">3:45</span>
+                </div>
+            </div>
+
+            <div class="extra-controls">
+                <button class="extra-icon">🎤</button>
+                <button class="extra-icon">🎧</button>
+                <div class="volume-bar">
+                    <span class="extra-icon">🔊</span>
+                    <div class="progress-bar-bg volume-bg">
+                        <div class="progress-bar-fill" style="width: 70%;"></div>
+                        <div class="progress-bar-handle"></div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
